@@ -1,0 +1,33 @@
+{
+  "providers": {
+    "ollama": {
+      "models": {
+        "qwen3.8:27b": {
+          "modelID": "qwen3.8:27b",
+          "limit": {
+            "input": 32768,
+            "context": 32768
+          }
+        },
+        "qwen3": {
+          "modelID": "qwen3",
+          "limit": {
+            "input": 65536,
+            "context": 65536
+          }
+        },
+        "qwen_coder_2.5": {
+          "modelID": "qwen_coder_2.5",
+          "limit": {
+            "input": 131072,
+            "context": 131072
+          }
+        }
+      }
+    }
+  },
+  "compaction": {
+    "auto": true,
+    "buffer": "25%"
+  }
+}
