@@ -1,3 +1,14 @@
+<!-- BEGIN:hg-port-convention -->
+
+## hg Port Convention
+
+The `hg` app must always run on a port that **starts with `30` and ends with `1`**.
+Valid ports follow the pattern `30?1` — e.g. `3001`, `3011`, `3021`, `3031`, and so on.
+The current port is **3001**. Keep all port references (dev scripts, test `baseURL`,
+Playwright `webServer` URL, and any hard-coded test URLs) in sync with this convention.
+
+<!-- END:hg-port-convention -->
+
 <!-- BEGIN:nextjs-agent-rules -->
 
 ## This is NOT the Next.js you know
